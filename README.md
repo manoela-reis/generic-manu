@@ -267,4 +267,4 @@ O objeto que pode levar tiro também precisa ter um **Collider2D** (não precisa
 
 ---
 
-Bom jogo e boas aulas! 🎉
+Arrasemmm! 🎉
